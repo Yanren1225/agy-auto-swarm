@@ -1,0 +1,12 @@
+{
+  "name": "agy-auto-swarm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatic Swarm orchestration plugin for Google Antigravity (Hydrogen parallel workers + Neon @verifier)",
+  "scripts": {
+    "check": "node --check scripts/package.mjs tests/plugin.test.mjs",
+    "test": "node --test tests/plugin.test.mjs",
+    "package": "node scripts/package.mjs"
+  }
+}

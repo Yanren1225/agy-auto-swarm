@@ -1,0 +1,18 @@
+{
+  "name": "auto-swarm",
+  "displayName": "Auto Swarm",
+  "version": "1.0.0",
+  "description": "Automatically orchestrates multi-module coding tasks in Antigravity's native Swarm mode: parallel Gemini 4 Hydrogen workers in isolated share workspaces, safe merge, and a Gemini 4 Neon @verifier diff & test gate.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Yanren1225",
+    "url": "https://github.com/Yanren1225"
+  },
+  "homepage": "https://github.com/Yanren1225/agy-auto-swarm",
+  "repository": "https://github.com/Yanren1225/agy-auto-swarm",
+  "suggestedPrompts": [
+    "按模块拆分并行实现这个多文件需求，并跑通测试",
+    "重构这几个模块，拆成并行 worker 实现并用 Neon verifier 审查 diff",
+    "排查并修复跨前后端的多个独立问题，最后全量验证测试"
+  ]
+}
